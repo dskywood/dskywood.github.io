@@ -1,0 +1,1089 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一蘑菇麻花_麻花喜剧短剧与蘑菇剧场_民间曲艺新编</title>
+<meta name="description" content="九一蘑菇麻花是一个专注民间曲艺与喜剧短剧的视频品牌，收录麻花剧场短剧、相声新编、市井情景剧与方言段子，提供剧集更新、演员访谈与观看路线，适合喜欢草根幽默的观众。">
+<meta name="keywords" content="麻花短剧,相声新编,市井情景剧,方言喜剧,民间曲艺">
+<style>
+:root{
+  --ink:#1c1a17;
+  --ink-2:#3f3a33;
+  --ink-3:#6d655a;
+  --line:#e2dbcd;
+  --line-2:#d2c8b5;
+  --paper:#fbf7ee;
+  --paper-2:#f4ede0;
+  --panel:#ffffff;
+  --brand:#b8471f;
+  --brand-2:#e0762b;
+  --brand-soft:#fbeade;
+  --gold:#c99a2e;
+  --green:#3f6b4a;
+  --radius:14px;
+  --radius-s:9px;
+  --shadow:0 2px 0 rgba(28,26,23,.04),0 10px 26px -18px rgba(28,26,23,.45);
+  --shadow-s:0 1px 0 rgba(28,26,23,.05),0 6px 16px -12px rgba(28,26,23,.4);
+  --max:1340px;
+  --header-h:60px;
+  --notice-h:40px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  font-size:16px;
+  line-height:1.7;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700;letter-spacing:.2px}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:1.2em}
+li{margin:0 0 6px}
+button{font:inherit;color:inherit}
+
+/* 吸顶 */
+.stick-wrap{
+  position:sticky;top:0;z-index:60;
+}
+.notice{
+  background:linear-gradient(90deg,#2b2620,#3b3229);
+  color:#f6ecd9;
+  font-size:13.5px;
+  height:var(--notice-h);
+  display:flex;align-items:center;
+}
+.notice .wrap{display:flex;align-items:center;gap:12px;width:100%}
+.notice .tag{
+  background:var(--brand);color:#fff;border-radius:99px;
+  padding:1px 9px;font-size:12px;letter-spacing:.5px;flex:none;
+}
+.notice p{margin:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#e6dac4}
+.notice b{color:#fff;font-weight:600}
+.notice .n-link{margin-left:auto;flex:none;color:#f3c98b;border-bottom:1px dashed rgba(243,201,139,.5);font-size:13px}
+header.site{
+  background:rgba(251,247,238,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+  height:var(--header-h);
+}
+header.site .wrap{display:flex;align-items:center;gap:18px;height:100%}
+.wrap{width:min(var(--max),100% - 40px);margin-inline:auto}
+.logo{display:flex;align-items:center;gap:9px;flex:none}
+.logo svg{width:32px;height:32px;flex:none}
+.logo .name{font-size:19px;font-weight:800;letter-spacing:1px;color:var(--ink)}
+.logo .name i{font-style:normal;color:var(--brand)}
+nav.main{display:flex;gap:4px;flex-wrap:wrap;margin-left:6px}
+nav.main a{
+  font-size:14px;padding:6px 11px;border-radius:99px;color:var(--ink-2);
+  border:1px solid transparent;white-space:nowrap;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);border-color:#f0d6c0;color:var(--brand);outline:none}
+.head-tools{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search{
+  display:flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line-2);
+  border-radius:99px;padding:4px 6px 4px 12px;
+}
+.search input{
+  border:0;outline:none;background:transparent;font-size:13.5px;width:132px;color:var(--ink);
+}
+.search input::placeholder{color:#a49a8b}
+.search button{
+  border:0;background:var(--brand);color:#fff;border-radius:99px;
+  padding:4px 12px;font-size:13px;cursor:pointer;
+}
+.search button:hover{background:#9c3a17}
+.btn{
+  display:inline-flex;align-items:center;gap:6px;border-radius:99px;
+  padding:7px 16px;font-size:14px;border:1px solid var(--brand);
+  background:var(--brand);color:#fff;cursor:pointer;font-weight:600;
+}
+.btn:hover{background:#9c3a17;border-color:#9c3a17}
+.btn.ghost{background:transparent;color:var(--brand);border-color:#e0bfa8}
+.btn.ghost:hover{background:var(--brand-soft)}
+
+/* 锚点偏移 */
+[id]{scroll-margin-top:calc(var(--header-h) + var(--notice-h) + 14px)}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:1px solid var(--line);
+  background:
+    radial-gradient(900px 380px at 82% -10%,#ffe9cf 0%,rgba(255,233,207,0) 70%),
+    radial-gradient(700px 320px at 6% 110%,#f2e6d2 0%,rgba(242,230,210,0) 70%),
+    var(--paper-2);
+}
+.hero .wrap{
+  display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+  gap:44px;align-items:center;padding:52px 0 46px;
+}
+.hero .kicker{
+  display:inline-flex;align-items:center;gap:8px;font-size:13px;letter-spacing:2px;
+  color:var(--brand);font-weight:700;margin-bottom:14px;
+}
+.hero .kicker::before{content:"";width:26px;height:2px;background:var(--brand);display:block}
+h1{
+  font-size:clamp(34px,4.4vw,56px);letter-spacing:3px;color:var(--ink);
+  font-family:"Songti SC","STSong","Noto Serif SC",serif;font-weight:800;
+}
+h1 em{font-style:normal;color:var(--brand)}
+.hero .lead{font-size:16.5px;color:var(--ink-2);margin:16px 0 22px;max-width:38em}
+.hero .lead b{color:var(--brand);font-weight:600}
+.hero-acts{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.hero-stats{display:flex;gap:26px;margin-top:30px;flex-wrap:wrap}
+.hero-stats div{font-size:13px;color:var(--ink-3)}
+.hero-stats strong{display:block;font-size:22px;color:var(--ink);font-family:"Songti SC",serif;letter-spacing:1px}
+.hero-art{position:relative}
+.hero-art .stage{
+  border-radius:22px;overflow:hidden;border:1px solid var(--line-2);
+  background:#fff;box-shadow:var(--shadow);
+}
+.hero-art img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.hero-art .badge{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border:1px solid var(--line-2);
+  border-radius:12px;padding:9px 14px;box-shadow:var(--shadow-s);font-size:13px;color:var(--ink-2);
+  max-width:230px;line-height:1.5;
+}
+.hero-art .badge b{color:var(--brand)}
+.hero-art .ribbon{
+  position:absolute;right:-8px;top:-12px;background:var(--gold);color:#2b2415;
+  font-size:12.5px;font-weight:700;letter-spacing:1px;padding:6px 14px;border-radius:99px;
+  box-shadow:var(--shadow-s);
+}
+
+/* 布局：三栏门户 */
+.layout{
+  display:grid;
+  grid-template-columns:180px minmax(0,1fr) 250px;
+  gap:30px;
+  padding:36px 0 8px;
+  align-items:start;
+}
+.side{position:sticky;top:calc(var(--header-h) + var(--notice-h) + 16px)}
+.side .box{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px;box-shadow:var(--shadow-s);margin-bottom:18px;
+}
+.side h4{
+  font-size:12px;letter-spacing:2px;color:var(--ink-3);font-weight:700;
+  padding-bottom:9px;margin-bottom:10px;border-bottom:1px dashed var(--line-2);
+}
+.chan-list{list-style:none;margin:0;padding:0}
+.chan-list li{margin:0}
+.chan-list a{
+  display:flex;justify-content:space-between;gap:8px;font-size:14px;color:var(--ink-2);
+  padding:7px 8px;border-radius:8px;
+}
+.chan-list a:hover,.chan-list a:focus-visible{background:var(--brand-soft);color:var(--brand);outline:none}
+.chan-list span{color:#a79c8b;font-size:12px}
+.side .note{font-size:12.5px;color:var(--ink-3);line-height:1.65;margin:0}
+
+/* 主内容 */
+.main{min-width:0}
+section.block{margin-bottom:38px}
+.block-head{display:flex;align-items:flex-end;gap:14px;margin-bottom:16px;flex-wrap:wrap}
+.block-head h2{
+  font-size:22px;letter-spacing:1px;font-family:"Songti SC","STSong",serif;
+  display:flex;align-items:center;gap:10px;
+}
+.block-head h2::before{
+  content:"";width:6px;height:20px;border-radius:3px;
+  background:linear-gradient(180deg,var(--brand-2),var(--brand));
+  flex:none;
+}
+.block-head .desc{font-size:13.5px;color:var(--ink-3);margin-left:auto}
+.link-more{font-size:13px;color:var(--brand);border-bottom:1px solid #ecc9b4}
+
+/* 概览 */
+.overview{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 26px;box-shadow:var(--shadow-s);
+}
+.overview p{color:var(--ink-2);font-size:15.4px;line-height:1.85}
+.overview p:last-child{margin-bottom:0}
+.overview strong{color:var(--brand);font-weight:600}
+
+/* 卡片网格 */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow-s);
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.card .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--paper-2)}
+.card .thumb img{width:100%;height:100%;object-fit:cover}
+.card .thumb .type{
+  position:absolute;left:10px;top:10px;background:rgba(28,26,23,.82);color:#fff;
+  font-size:11.5px;padding:2px 9px;border-radius:99px;letter-spacing:.5px;
+}
+.card .body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:16px;letter-spacing:.3px}
+.card .txt{font-size:13.2px;color:var(--ink-3);line-height:1.66;margin:0;flex:1}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tags span{
+  font-size:11.5px;color:var(--ink-2);background:var(--paper-2);
+  border:1px solid var(--line);border-radius:99px;padding:1px 8px;
+}
+.card .meta{
+  display:flex;justify-content:space-between;align-items:center;font-size:12px;
+  color:var(--ink-3);border-top:1px dashed var(--line);padding-top:8px;
+}
+.card .meta b{color:var(--brand);font-size:13px}
+
+/* 更新流 */
+.updates{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow-s);
+}
+.updates li{
+  display:grid;grid-template-columns:74px 1fr auto;gap:14px;align-items:baseline;
+  padding:12px 18px;border-bottom:1px solid #f0e9dc;font-size:14px;margin:0;list-style:none;
+}
+.updates li:last-child{border-bottom:0}
+.updates ul{list-style:none;margin:0;padding:0}
+.updates .time{font-size:12.5px;color:#a2988a;font-variant-numeric:tabular-nums}
+.updates .t{font-weight:600;color:var(--ink);margin-right:8px}
+.updates .s{color:var(--ink-3);font-size:13.4px}
+.updates .pill{font-size:11.5px;color:var(--green);background:#eaf2ea;border-radius:99px;padding:1px 9px;white-space:nowrap}
+.updates .pill.new{color:var(--brand);background:var(--brand-soft)}
+
+/* 分类入口 */
+.cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);
+  padding:14px 14px 13px;display:flex;flex-direction:column;gap:4px;box-shadow:var(--shadow-s);
+  transition:border-color .16s ease,background .16s ease;
+}
+.cat:hover{border-color:#e3bfa6;background:#fffaf3}
+.cat b{font-size:15px;letter-spacing:.5px}
+.cat small{font-size:12px;color:var(--ink-3);line-height:1.5}
+
+/* 深度 */
+.deep{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 28px;box-shadow:var(--shadow-s);
+}
+.deep h3{
+  font-size:17.5px;margin:22px 0 8px;letter-spacing:.4px;
+  padding-left:11px;border-left:3px solid var(--brand-2);
+}
+.deep h3:first-of-type{margin-top:6px}
+.deep p{font-size:15.2px;color:var(--ink-2);line-height:1.85}
+.deep ul{padding-left:1.1em}
+.deep li{font-size:14.8px;color:var(--ink-2);line-height:1.8}
+.deep li b{color:var(--ink)}
+.deep .quote{
+  background:var(--brand-soft);border-left:3px solid var(--brand);
+  padding:12px 16px;border-radius:0 10px 10px 0;font-size:14.6px;color:#8a3a17;margin:14px 0;
+}
+
+/* 观看路线：编号步骤 */
+.steps{counter-reset:step;display:grid;gap:12px}
+.step{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);
+  padding:14px 16px 14px 54px;position:relative;box-shadow:var(--shadow-s);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:14px;top:14px;width:26px;height:26px;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:13px;font-weight:700;
+  display:grid;place-items:center;font-family:"Songti SC",serif;
+}
+.step b{display:block;font-size:15px;margin-bottom:3px}
+.step p{margin:0;font-size:13.6px;color:var(--ink-3);line-height:1.7}
+
+/* FAQ */
+.faq{display:grid;gap:10px}
+details{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);
+  padding:0 16px;box-shadow:var(--shadow-s);
+}
+details[open]{border-color:#e3bfa6;background:#fffdf8}
+summary{
+  cursor:pointer;font-size:14.8px;font-weight:600;padding:13px 26px 13px 0;
+  position:relative;list-style:none;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";position:absolute;right:0;top:11px;font-size:19px;color:var(--brand);
+  font-weight:400;line-height:1;
+}
+details[open] summary::after{content:"–"}
+summary:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;border-radius:4px}
+details .ans{font-size:14.2px;color:var(--ink-2);line-height:1.8;padding:0 0 14px;border-top:1px dashed var(--line);margin-top:-2px;padding-top:10px}
+details .ans p:last-child{margin-bottom:0}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cmt{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);
+  padding:13px 15px;box-shadow:var(--shadow-s);
+}
+.cmt .who{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.avatar{
+  width:26px;height:26px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-size:12px;font-weight:700;color:#fff;background:var(--brand-2);
+}
+.cmt .who b{font-size:13.4px}
+.cmt .who span{font-size:11.5px;color:#a79c8b;margin-left:auto}
+.cmt p{margin:0;font-size:13.5px;color:var(--ink-2);line-height:1.7}
+.cmt .ref{color:var(--brand);font-weight:600}
+
+/* 资讯 */
+.news{display:grid;gap:12px}
+.news-item{
+  display:grid;grid-template-columns:132px minmax(0,1fr);gap:14px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);
+  padding:11px;box-shadow:var(--shadow-s);
+}
+.news-item img{width:100%;height:100%;aspect-ratio:3/2;object-fit:cover;border-radius:7px;background:var(--paper-2)}
+.news-item h3{font-size:15px;margin-bottom:4px}
+.news-item .date{font-size:12px;color:#a79c8b;margin-bottom:4px}
+.news-item p{margin:0;font-size:13.4px;color:var(--ink-3);line-height:1.65}
+
+/* 相关推荐 标签索引 */
+.index-tags{display:flex;flex-wrap:wrap;gap:9px}
+.index-tags a{
+  font-size:13.5px;padding:6px 14px;border-radius:99px;background:var(--panel);
+  border:1px solid var(--line-2);color:var(--ink-2);box-shadow:var(--shadow-s);
+}
+.index-tags a:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+
+/* 榜单 */
+.rank{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:8px 6px;box-shadow:var(--shadow-s);
+}
+.rank ol{list-style:none;margin:0;padding:0;counter-reset:rk}
+.rank li{
+  counter-increment:rk;display:grid;grid-template-columns:30px 1fr auto;gap:10px;
+  align-items:center;padding:10px 12px;border-bottom:1px dashed var(--line);margin:0;
+  font-size:14px;
+}
+.rank li:last-child{border-bottom:0}
+.rank li::before{
+  content:counter(rk);font-family:"Songti SC",serif;font-weight:700;font-size:15px;
+  color:#b3a794;text-align:center;
+}
+.rank li:nth-child(-n+3)::before{color:var(--brand)}
+.rank .nm{font-weight:600}
+.rank .nm small{display:block;font-weight:400;color:var(--ink-3);font-size:12px}
+.rank .heat{font-size:12.5px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+
+/* 右辅助栏 */
+.rail-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 15px;box-shadow:var(--shadow-s);margin-bottom:18px;
+}
+.rail-card h4{
+  font-size:13px;letter-spacing:1.5px;color:var(--ink);font-weight:700;margin-bottom:10px;
+  display:flex;align-items:center;gap:7px;
+}
+.rail-card h4::before{content:"";width:3px;height:14px;background:var(--brand);border-radius:2px}
+.rail-card .mini{list-style:none;margin:0;padding:0}
+.rail-card .mini li{margin:0 0 9px;font-size:13.4px;line-height:1.55}
+.rail-card .mini li:last-child{margin-bottom:0}
+.rail-card .mini a:hover{color:var(--brand)}
+.rail-card .mini span{color:#a79c8b;font-size:12px;display:block}
+.rail-card p{font-size:12.8px;color:var(--ink-3);line-height:1.7;margin:0}
+.rail-tags{display:flex;flex-wrap:wrap;gap:6px}
+.rail-tags a{font-size:12.3px;background:var(--paper-2);border:1px solid var(--line);border-radius:99px;padding:2px 9px;color:var(--ink-2)}
+.rail-tags a:hover{color:var(--brand);border-color:#e8c8b2}
+.quote-card{
+  background:linear-gradient(150deg,#fdf1e2,#f8e6d1);
+  border:1px solid #ecd3b8;border-radius:var(--radius);padding:16px;
+}
+.quote-card p{font-size:13.6px;color:#7c4423;line-height:1.75;margin:0 0 10px}
+.quote-card .who{font-size:12px;color:#a06a45}
+
+/* 搜索结果提示 */
+.search-note{
+  display:none;background:#fff8ec;border:1px dashed var(--brand-2);color:#8a4b1c;
+  border-radius:var(--radius-s);padding:10px 14px;font-size:13.6px;margin-bottom:16px;
+}
+.search-note.on{display:block}
+
+/* 页尾 */
+footer.site{
+  margin-top:26px;background:#211d18;color:#cfc4b2;padding:42px 0 26px;
+  border-top:4px solid var(--brand);
+}
+footer.site .cols{
+  display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:28px;
+  padding-bottom:26px;border-bottom:1px solid rgba(255,255,255,.1);
+}
+footer.site h5{font-size:13px;letter-spacing:1.5px;color:#fff;margin:0 0 12px;font-weight:700}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{margin:0 0 7px;font-size:13.4px}
+footer.site a{color:#c3b8a6}
+footer.site a:hover{color:#f5c07a}
+footer.site .brandline{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+footer.site .brandline svg{width:30px;height:30px}
+footer.site .brandline b{font-size:18px;color:#fff;letter-spacing:1.5px}
+footer.site .about{font-size:13.2px;line-height:1.8;color:#a99e8c;max-width:34em}
+footer.site .bottom{
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  padding-top:18px;font-size:12.4px;color:#8e8474;
+}
+
+/* 响应式 */
+@media (max-width:1180px){
+  .layout{grid-template-columns:170px minmax(0,1fr);}
+  .rail{grid-column:1 / -1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+  .rail .rail-card,.rail .quote-card{margin-bottom:0}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cats{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:30px;padding:40px 0 38px}
+  .hero-art{order:2}
+  .nav-wrap{display:none}
+  nav.main{display:none}
+  .search input{width:104px}
+}
+@media (max-width:860px){
+  .layout{grid-template-columns:1fr}
+  .side{position:static;order:2}
+  .side .box{margin-bottom:14px}
+  .chan-list{display:flex;flex-wrap:wrap;gap:6px}
+  .chan-list a{background:var(--paper-2);border:1px solid var(--line);border-radius:99px;padding:5px 12px;font-size:13px}
+  .side h4{border-bottom:0;padding-bottom:4px;margin-bottom:8px}
+  .rail{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .comments{grid-template-columns:1fr}
+}
+@media (max-width:740px){
+  .wrap{width:calc(100% - 28px)}
+  .notice .n-link{display:none}
+  .notice{font-size:12.5px}
+  header.site .wrap{gap:10px}
+  .head-tools .search input{width:84px}
+  .head-tools .btn{display:none}
+  .cards{grid-template-columns:1fr}
+  .cats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rail{grid-template-columns:1fr}
+  .news-item{grid-template-columns:104px minmax(0,1fr);gap:10px}
+  .updates li{grid-template-columns:1fr;gap:2px;padding:11px 14px}
+  .updates .time{order:2;font-size:12px}
+  .hero-stats{gap:18px}
+  .deep,.overview{padding:20px 17px}
+  footer.site .cols{grid-template-columns:1fr 1fr;gap:20px}
+  .logo .name{font-size:17px}
+}
+@media (max-width:400px){
+  .head-tools .search{display:none}
+  .hero-acts .btn{width:100%;justify-content:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="stick-wrap">
+  <div class="notice" role="region" aria-label="更新公告">
+    <div class="wrap">
+      <span class="tag">今日更新</span>
+      <p><b>《蒜香胡同》第 8 集</b>上线；<b>蘑菇剧场</b>新增 3 段新编相声；<b>方言喜乐汇</b>本周五直播开箱。</p>
+      <a class="n-link" href="#updates">查看全部更新 →</a>
+    </div>
+  </div>
+
+  <header class="site">
+    <div class="wrap">
+      <a class="logo" href="#top" aria-label="九一蘑菇麻花首页">
+        <svg viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M20 4c3.2 0 5.6 2.4 5.6 5.4 0 1.3-.5 2.5-1.3 3.4 2.6.9 4.4 3.3 4.4 6.2 0 3.6-2.9 6.4-6.5 6.4h-4.4c-3.6 0-6.5-2.8-6.5-6.4 0-2.9 1.8-5.3 4.4-6.2-.8-.9-1.3-2.1-1.3-3.4C14.4 6.4 16.8 4 20 4z" fill="#b8471f"/>
+          <path d="M14 26h12l-2.4 9.2a1.6 1.6 0 0 1-1.6 1.2h-4a1.6 1.6 0 0 1-1.6-1.2L14 26z" fill="#e0762b"/>
+          <circle cx="17.4" cy="14.6" r="1.5" fill="#fbf7ee"/>
+          <circle cx="22.6" cy="14.6" r="1.5" fill="#fbf7ee"/>
+        </svg>
+        <span class="name">九一蘑菇<i>麻花</i></span>
+      </a>
+
+      <nav class="main" aria-label="主题导航">
+        <a href="#featured">麻花剧场</a>
+        <a href="#updates">最新更新</a>
+        <a href="#cats">频道分类</a>
+        <a href="#deep">深度解析</a>
+        <a href="#guide">观看路线</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+
+      <div class="head-tools">
+        <form class="search" role="search" onsubmit="return false;">
+          <label for="q" style="position:absolute;left:-9999px">搜索条目</label>
+          <input id="q" type="search" placeholder="搜剧名/演员/段子" autocomplete="off">
+          <button type="button" id="qbtn">查找</button>
+        </form>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <section class="hero" aria-label="主题首屏">
+    <div class="wrap">
+      <div>
+        <span class="kicker">民间曲艺 · 喜剧短剧</span>
+        <h1>九一蘑菇麻花</h1>
+        <p class="lead">一个把<b>麻花剧场短剧</b>、新编相声和市井情景剧放在同一张节目单上的内容品牌。我们记录胡同里的笑料、菜市场里的争执、方言里的机锋，用 8 到 15 分钟的短剧把普通人一天里最值得回味的片段留下来。</p>
+        <div class="hero-acts">
+          <a class="btn" href="#featured">进入麻花剧场</a>
+          <a class="btn ghost" href="#updates">看今日更新</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>386</strong>部短剧在架</div>
+          <div><strong>42</strong>位常驻演员</div>
+          <div><strong>每周 5 更</strong>固定档期</div>
+          <div><strong>9.1</strong>社区口碑分</div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <span class="ribbon">蘑菇剧场 · 第 4 季</span>
+        <div class="stage">
+          <img src="https://picsum.photos/seed/jiuyi-mogu-mahua01/800/600" width="800" height="600" alt="麻花剧场胡同情景剧舞台布景" loading="lazy">
+        </div>
+        <div class="badge"><b>今晚 20:00</b> 《蒜香胡同》第 8 集首播，蘑菇剧场同步上线方言版。</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="layout">
+
+      <!-- 左频道索引 -->
+      <aside class="side" aria-label="频道索引">
+        <div class="box">
+          <h4>频道索引</h4>
+          <ul class="chan-list">
+            <li><a href="#cats">麻花短剧 <span>126</span></a></li>
+            <li><a href="#cats">相声新编 <span>58</span></a></li>
+            <li><a href="#cats">市井情景剧 <span>74</span></a></li>
+            <li><a href="#cats">方言喜乐汇 <span>41</span></a></li>
+            <li><a href="#cats">独角段子 <span>33</span></a></li>
+            <li><a href="#cats">后台花絮 <span>27</span></a></li>
+            <li><a href="#cats">演员访谈 <span>19</span></a></li>
+            <li><a href="#cats">曲艺小课堂 <span>22</span></a></li>
+            <li><a href="#cats">社区投稿 <span>16</span></a></li>
+          </ul>
+        </div>
+        <div class="box">
+          <h4>本周档期</h4>
+          <p class="note">周一 相声新编<br>周三 市井情景剧<br>周五 方言喜乐汇直播<br>周六 麻花短剧双更<br>周日 后台花絮合集</p>
+        </div>
+      </aside>
+
+      <!-- 主内容 -->
+      <div class="main">
+
+        <div class="search-note" id="searchNote" role="status" aria-live="polite"></div>
+
+        <!-- 1 概览 -->
+        <section class="block" id="overview">
+          <div class="block-head">
+            <h2>这个领域里都有什么</h2>
+            <span class="desc">约 420 字</span>
+          </div>
+          <div class="overview">
+            <p>九一蘑菇麻花做的不是单一口味的喜剧。它把民间曲艺的底子和短视频的节奏缝在一起：<strong>麻花短剧</strong>负责讲故事，一集 12 分钟上下，围绕一个街坊矛盾展开，结尾往往靠一句方言抖包袱；<strong>相声新编</strong>负责抖机灵，把老段子的结构拆开，填进外卖、租房、家长群这些当下的题材；<strong>市井情景剧</strong>更像连续剧，人物固定、场景固定，看的是关系和分寸。</p>
+            <p>再往下还有更轻的品类。独角段子由一位演员对着镜头讲三分钟，适合通勤时刷；方言喜乐汇是直播形态，观众点题、演员现挂；后台花絮和演员访谈则是把台前的人还原成普通人。曲艺小课堂讲的是快板、贯口、捧逗的基本功，社区投稿则开放给民间票友。</p>
+            <p>当前值得关注的有三条线：一是蘑菇剧场第四季开播，《蒜香胡同》换了新的院落场景，人物关系更密；二是相声新编推出了“菜市场系列”，把讨价还价写成了对口；三是方言喜乐汇开始做地域专场，川渝、东北、胶东各有一场。想入门的人，从短剧切入最省力；想听语言的，直接去相声新编；想追人物，就从市井情景剧的第一季顺着看。</p>
+          </div>
+        </section>
+
+        <!-- 2 精选推荐 -->
+        <section class="block" id="featured">
+          <div class="block-head">
+            <h2>麻花剧场精选条目</h2>
+            <span class="desc">9 部正在更新的作品</span>
+          </div>
+          <div class="cards" id="cardGrid">
+
+            <article class="card">
+              <div class="thumb"><img src="https://picsum.photos/seed/suanxiang-hutong11/400/300" width="400" height="300" alt="蒜香胡同情景剧院落场景封面" loading="lazy"><span class="type">市井情景剧</span></div>
+              <div class="body">
+                <h3>蒜香胡同</h3>
+                <p class="txt">北京南城一条老胡同的六户人家，围绕公共厨房、晾衣绳和一只总在别人家吃饭的猫展开。第四季把镜头挪到拆迁前的最后一个夏天，笑点里带点舍不得。</p>
+                <div class="tags"><span>胡同生活</span><span>群像</span><span>京味对白</span></div>
+                <div class="meta"><span>更新至第 8 集</span><b>9.4 分</b></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="thumb"><img src="https://picsum.photos/seed/caishichang-xiansheng07/400/300" width="400" height="300" alt="菜市场先生相声新编舞台照" loading="lazy"><span class="type">相声新编</span></div>
+              <div class="body">
+                <h3>菜市场先生</h3>
+                <p class="txt">一对搭档把讨价还价、缺斤短两、代客杀鱼写成了三段对口。捧哏负责报菜名，逗哏负责砍价，最后一段用贯口把整条摊位的价目表念完。</p>
+                <div class="tags"><span>对口相声</span><span>贯口</span><span>市井题材</span></div>
+                <div class="meta"><span>共 12 段</span><b>9.2 分</b></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="thumb"><img src="https://picsum.photos/seed/mogu-juchang-s4/400/300" width="400" height="300" alt="蘑菇剧场第四季舞台灯光封面" loading="lazy"><span class="type">麻花短剧</span></div>
+              <div class="body">
+                <h3>蘑菇剧场·第四季</h3>
+                <p class="txt">每集一个独立故事，共用同一套演员班底。本季主题是“误会”，从快递送错门到相亲认错人，12 分钟内完成起承转合，最后一分钟必反转。</p>
+                <div class="tags"><span>单元剧</span><span>反转</span><span>班底演员</span></div>
+                <div class="meta"><span>已上线 6 集</span><b>9.1 分</b></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="thumb"><img src="https://picsum.photos/seed/fangyan-xilehui02/400/300" width="400" height="300" alt="方言喜乐汇直播现场封面" loading="lazy"><span class="type">方言喜乐汇</span></div>
+              <div class="body">
+                <h3>方言喜乐汇·川渝专场</h3>
+                <p class="txt">观众在评论区出题，演员用四川话即兴接梗，从火锅蘸碟配方聊到轻轨报站。全程无脚本，现场收音，字幕组同步打字幕。</p>
+                <div class="tags"><span>直播</span><span>即兴</span><span>四川话</span></div>
+                <div class="meta"><span>周五 20:00 开播</span><b>9.0 分</b></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="thumb"><img src="https://picsum.photos/seed/dujiao-duanzi14/400/300" width="400" height="300" alt="独角段子演员面对镜头封面" loading="lazy"><span class="type">独角段子</span></div>
+              <div class="body">
+                <h3>一个人的家长群</h3>
+                <p class="txt">一位演员分饰家长、老师和家委会主任，三分钟内演完一次群内接龙。台词几乎都来自真实群聊截图，看的人一边笑一边对号入座。</p>
+                <div class="tags"><span>单口</span><span>一人多角</span><span>现实题材</span></div>
+                <div class="meta"><span>3 分 40 秒</span><b>9.3 分</b></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="thumb"><img src="https://picsum.photos/seed/houtai-huaxu33/400/300" width="400" height="300" alt="后台花絮演员化妆间记录" loading="lazy"><span class="type">后台花絮</span></div>
+              <div class="body">
+                <h3>化妆间里的第二场戏</h3>
+                <p class="txt">记录《蒜香胡同》开拍前四十分钟：谁在背词、谁在改词、谁在抢最后一块点心。没有解说，只有同期声，是理解演员默契的捷径。</p>
+                <div class="tags"><span>幕后</span><span>同期声</span><span>剧组日常</span></div>
+                <div class="meta"><span>共 9 集</span><b>8.8 分</b></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="thumb"><img src="https://picsum.photos/seed/quyi-xiaoketang09/400/300" width="400" height="300" alt="曲艺小课堂快板教学封面" loading="lazy"><span class="type">曲艺小课堂</span></div>
+              <div class="body">
+                <h3>快板入门：七块板怎么起手</h3>
+                <p class="txt">从持板姿势讲到“嗒嗒嗒”的基本点，配慢速示范和常见错误对照。想听懂相声里的板眼，这一集比看十段段子管用。</p>
+                <div class="tags"><span>快板</span><span>基本功</span><span>教学</span></div>
+                <div class="meta"><span>18 分钟</span><b>9.0 分</b></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="thumb"><img src="https://picsum.photos/seed/yanyuan-fangtan21/400/300" width="400" height="300" alt="演员访谈节目录制现场" loading="lazy"><span class="type">演员访谈</span></div>
+              <div class="body">
+                <h3>捧哏的自我修养</h3>
+                <p class="txt">三位常年站在桌子后面的捧哏聊“怎么接住一个烂包袱”，谈到节奏、气口和什么时候该闭嘴。对想写段子的人是很实在的一课。</p>
+                <div class="tags"><span>访谈</span><span>捧哏</span><span>创作方法</span></div>
+                <div class="meta"><span>42 分钟</span><b>9.1 分</b></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="thumb"><img src="https://picsum.photos/seed/shequ-tougao18/400/300" width="400" height="300" alt="社区投稿票友登台演出" loading="lazy"><span class="type">社区投稿</span></div>
+              <div class="body">
+                <h3>票友投稿：修车摊的对口</h3>
+                <p class="txt">来自天津的两位修车师傅自己写的段子，讲补胎、打气和赊账。结构不算工整，但生活细节密，是社区投稿里转发最多的一条。</p>
+                <div class="tags"><span>票友</span><span>原创段子</span><span>天津话</span></div>
+                <div class="meta"><span>11 分钟</span><b>8.7 分</b></div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- 3 最新更新 -->
+        <section class="block" id="updates">
+          <div class="block-head">
+            <h2>最新更新与播出动态</h2>
+            <span class="desc">11 条 · 按时间倒序</span>
+          </div>
+          <div class="updates">
+            <ul>
+              <li><span class="time">11-29 18:00</span><span><span class="t">《蒜香胡同》第 8 集</span><span class="s">公共厨房停水，六户人家为一只水桶排班，结尾揭晓是谁偷偷接了水管。</span></span><span class="pill new">新上线</span></li>
+              <li><span class="time">11-29 14:20</span><span><span class="t">相声新编“菜市场系列”</span><span class="s">新增第三段《代客杀鱼》，贯口部分把十二种鱼名一口气念完。</span></span><span class="pill new">新上线</span></li>
+              <li><span class="time">11-28 21:10</span><span><span class="t">方言喜乐汇·胶东专场</span><span class="s">直播回放已上传，含观众点题“用胶东话解释什么是内卷”。</span></span><span class="pill">回放</span></li>
+              <li><span class="time">11-28 16:40</span><span><span class="t">《一个人的家长群》</span><span class="s">播放量破两百万，评论区开始接龙真实群聊截图。</span></span><span class="pill">数据</span></li>
+              <li><span class="time">11-27 19:00</span><span><span class="t">蘑菇剧场第四季</span><span class="s">第 6 集《认错人》上线，反转点在最后 40 秒，弹幕提示“别快进”。</span></span><span class="pill new">新上线</span></li>
+              <li><span class="time">11-27 10:30</span><span><span class="t">演员访谈《捧哏的自我修养》</span><span class="s">加更番外 8 分钟，聊“包袱抖早了怎么救”。</span></span><span class="pill">加更</span></li>
+              <li><span class="time">11-26 20:00</span><span><span class="t">曲艺小课堂</span><span class="s">《贯口换气的三个位置》上线，配慢速示范音频。</span></span><span class="pill new">新上线</span></li>
+              <li><span class="time">11-26 15:00</span><span><span class="t">社区投稿通道</span><span class="s">本月收到 47 条投稿，其中 6 条进入排练厅试演。</span></span><span class="pill">公告</span></li>
+              <li><span class="time">11-25 19:30</span><span><span class="t">《修车摊的对口》</span><span class="s">票友投稿上线，作者本人出镜做了 2 分钟创作说明。</span></span><span class="pill">新上线</span></li>
+              <li><span class="time">11-25 12:00</span><span><span class="t">后台花絮</span><span class="s">《化妆间里的第二场戏》更新第 9 集，镜头记录一次临时改词。</span></span><span class="pill">更新</span></li>
+              <li><span class="time">11-24 20:00</span><span><span class="t">档期调整</span><span class="s">方言喜乐汇由周四改为周五 20:00 固定开播，与短剧双更错开。</span></span><span class="pill">公告</span></li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- 4 分类入口 -->
+        <section class="block" id="cats">
+          <div class="block-head">
+            <h2>按品类找内容</h2>
+            <span class="desc">8 个分类 · 点击可筛选下方条目</span>
+          </div>
+          <div class="cats" id="catGrid">
+            <a class="cat" href="#featured" data-cat="麻花短剧"><b>麻花短剧</b><small>12 分钟一个故事，结尾反转</small></a>
+            <a class="cat" href="#featured" data-cat="相声新编"><b>相声新编</b><small>老结构装新题材的对口与单口</small></a>
+            <a class="cat" href="#featured" data-cat="市井情景剧"><b>市井情景剧</b><small>固定人物、固定场景的连续剧</small></a>
+            <a class="cat" href="#featured" data-cat="方言喜乐汇"><b>方言喜乐汇</b><small>直播即兴，观众点题现挂</small></a>
+            <a class="cat" href="#featured" data-cat="独角段子"><b>独角段子</b><small>三分钟单口，一人多角</small></a>
+            <a class="cat" href="#featured" data-cat="后台花絮"><b>后台花絮</b><small>开拍前的化妆间与排练厅</small></a>
+            <a class="cat" href="#featured" data-cat="演员访谈"><b>演员访谈</b><small>聊节奏、气口和创作方法</small></a>
+            <a class="cat" href="#featured" data-cat="曲艺小课堂"><b>曲艺小课堂</b><small>快板、贯口、捧逗基本功</small></a>
+          </div>
+        </section>
+
+        <!-- 5 深度解析 -->
+        <section class="block" id="deep">
+          <div class="block-head">
+            <h2>深读：麻花短剧和相声新编差在哪</h2>
+            <span class="desc">约 480 字</span>
+          </div>
+          <div class="deep">
+            <p>很多人把九一蘑菇麻花当成一个“搞笑合集”，其实内部差别很大。同样是逗人笑，短剧靠人物关系推进，相声靠语言结构翻包袱，判断标准也完全不同。</p>
+
+            <h3>短剧看的是“关系有没有变化”</h3>
+            <p>麻花短剧和市井情景剧都属于叙事型。区别在于长度：短剧一集 12 分钟，必须在前 90 秒立住人物，中间制造一次误会，最后 60 秒解决；情景剧可以跨集铺陈，观众记住的是人物习惯，比如谁总爱占小便宜、谁永远在劝架。判断一部短剧好不好，先看结尾的反转是不是从前面的细节里长出来的，如果反转靠新信息硬塞，笑完就空了。</p>
+
+            <h3>相声看的是“包袱的位置对不对”</h3>
+            <p>相声新编的难点不在写笑点，而在铺。一个包袱抖响，前面往往要垫三到四句看似无关的话。菜市场系列里《代客杀鱼》最典型：逗哏先抱怨鱼贩缺斤短两，捧哏慢悠悠报出十二种鱼的市价，等观众以为要吵起来，逗哏突然说“那你帮我挑条最小的”。这里贯口不是炫技，是把情绪推到顶点再松手。</p>
+
+            <div class="quote">看相声新编时不妨留意捧哏的台词量：好的捧哏一场只说二十来句，但每句都卡在节奏的缝隙上。</div>
+
+            <h3>三条实用的判断维度</h3>
+            <ul>
+              <li><b>语言密度：</b>方言喜乐汇和独角段子单位时间信息量最高，适合专注看；后台花絮最松，适合当背景音。</li>
+              <li><b>连续性：</b>情景剧需要按顺序看，短剧可以跳着看，相声新编每段独立。</li>
+              <li><b>现场感：</b>直播和专场有观众反应，笑声会带动节奏；录播更干净，但少了一层互动。</li>
+            </ul>
+            <p>如果只想验证自己喜不喜欢这类内容，先看《一个人的家长群》和《认错人》两条，一条是单口语言，一条是叙事反转，两种路子各占一半。看完再决定往哪个方向深挖，比从第一季顺着刷效率高得多。</p>
+          </div>
+        </section>
+
+        <!-- 6 观看路线 -->
+        <section class="block" id="guide">
+          <div class="block-head">
+            <h2>第一次看，按这个顺序走</h2>
+            <span class="desc">4 步 · 约 90 分钟</span>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <b>先看一条独角段子试口味</b>
+              <p>三分钟，成本最低。《一个人的家长群》能立刻判断你吃不吃这种“一人多角 + 现实题材”的路子。</p>
+            </div>
+            <div class="step">
+              <b>再看一集麻花短剧</b>
+              <p>选《认错人》，12 分钟完整走一遍起承转合，感受结尾反转是从哪句台词埋下的。</p>
+            </div>
+            <div class="step">
+              <b>接着听一段对口相声</b>
+              <p>《代客杀鱼》重点听贯口和捧哏的接话位置，这是和短剧完全不同的欣赏方式。</p>
+            </div>
+            <div class="step">
+              <b>最后进情景剧，从第一季开始</b>
+              <p>《蒜香胡同》人物多，按顺序看才分得清六户人家的关系；追到第四季，笑点会翻倍。</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 7 FAQ -->
+        <section class="block" id="faq">
+          <div class="block-head">
+            <h2>常见问题</h2>
+            <span class="desc">6 个高频提问</span>
+          </div>
+          <div class="faq">
+            <details>
+              <summary>麻花短剧一般多久更新一集？</summary>
+              <div class="ans"><p>蘑菇剧场常规档期是每周六双更，一季 12 集，遇到节日会加更番外。市井情景剧《蒜香胡同》节奏慢一些，每周三更新一集，一季 10 集，播完后会有两周休整期。</p></div>
+            </details>
+            <details>
+              <summary>相声新编和传统相声有什么区别？</summary>
+              <div class="ans"><p>结构上沿用了对口相声的“垫话—正活—底”，但题材换成了外卖、租房、家长群这些当下的事，贯口和柳活也做了缩短处理，适应十几分钟的线上时长。传统段子里的伦理哏和旧称谓基本不用。</p></div>
+            </details>
+            <details>
+              <summary>第一次接触，从哪一条开始看比较好？</summary>
+              <div class="ans"><p>想省时间就从《一个人的家长群》入手，三分钟见分晓；想完整感受叙事就选《认错人》。不建议一上来就刷情景剧，人物关系需要铺垫，容易看不进去。</p></div>
+            </details>
+            <details>
+              <summary>方言喜乐汇听不懂方言怎么办？</summary>
+              <div class="ans"><p>直播时有字幕组同步打字幕，回放版本也带完整字幕。川渝、东北、胶东三个专场里，东北话门槛最低，胶东专场的笑点更多依赖语气而非词汇，字幕能补上大部分信息。</p></div>
+            </details>
+            <details>
+              <summary>情景剧必须按顺序看吗？</summary>
+              <div class="ans"><p>建议按顺序。《蒜香胡同》前三季建立的是六户人家的关系和各自的说话习惯，第四季很多笑点建立在前面的旧账上。如果只想试看，可以挑第三季第 5 集《晾衣绳》，单集也能成立。</p></div>
+            </details>
+            <details>
+              <summary>社区投稿有门槛吗，票友的段子会被采用吗？</summary>
+              <div class="ans"><p>没有专业门槛，投稿需要一段完整表演录像和文字稿。本月 47 条投稿里有 6 条进入排练厅试演，《修车摊的对口》就是从投稿直接上线的例子。题材具体、细节真实的作品更容易被选中。</p></div>
+            </details>
+          </div>
+        </section>
+
+        <!-- 8 评论 -->
+        <section class="block" id="comments">
+          <div class="block-head">
+            <h2>观众怎么说</h2>
+            <span class="desc">14 条 · 来自社区</span>
+          </div>
+          <div class="comments">
+            <div class="cmt"><div class="who"><span class="avatar">老</span><b>老张头看戏</b><span>11-29</span></div><p>《蒜香胡同》第八集那个水桶排班太真实了，我小时候住平房就是这么轮着的。<span class="ref">结尾</span>揭晓是谁接的水管，笑完还有点酸。</p></div>
+            <div class="cmt"><div class="who"><span class="avatar">小</span><b>小满不吃香菜</b><span>11-29</span></div><p>菜市场系列的贯口是真的练过，十二种鱼名一口气下来不喘。就是第三段节奏稍快，字幕差点跟不上。</p></div>
+            <div class="cmt"><div class="who"><span class="avatar">南</span><b>南城李姐</b><span>11-28</span></div><p>不太喜欢《一个人的家长群》的结尾，前面铺得很足，最后收得有点急。中间一人多角的切换是真好。</p></div>
+            <div class="cmt"><div class="who"><span class="avatar">阿</span><b>阿宽在加班</b><span>11-28</span></div><p>通勤路上刷独角段子刚好，三分钟一条，到站正好结束。希望多出几个题材，别老围着家长群转。</p></div>
+            <div class="cmt"><div class="who"><span class="avatar">胶</span><b>胶东小嫚</b><span>11-28</span></div><p>胶东专场笑死，用方言解释内卷那段我给我妈看了三遍。字幕组辛苦了，有些词真的没法直译。</p></div>
+            <div class="cmt"><div class="who"><span class="avatar">曲</span><b>曲艺票友老周</b><span>11-27</span></div><p>《捧哏的自我修养》值得反复听，尤其讲“包袱抖早了怎么救”那八分钟，都是台上摔出来的经验。</p></div>
+            <div class="cmt"><div class="who"><span class="avatar">夜</span><b>夜班公交</b><span>11-27</span></div><p>情景剧我还是从第一季开始补的，人物太多，跳着看完全分不清谁是谁家的。现在追到第三季，值。</p></div>
+            <div class="cmt"><div class="who"><span class="avatar">木</span><b>木木想早睡</b><span>11-26</span></div><p>快板入门那集很实用，持板姿势纠正了我一直以来的错误。就是希望能加一节讲怎么听板眼。</p></div>
+            <div class="cmt"><div class="who"><span class="avatar">大</span><b>大望路王先生</b><span>11-26</span></div><p>《认错人》的反转确实埋得巧，第二分钟那句“你戴眼镜吗”就是伏笔，回头重看才发现。</p></div>
+            <div class="cmt"><div class="who"><span class="avatar">鱼</span><b>鱼丸粗面</b><span>11-25</span></div><p>后台花絮比正片还好看，化妆间里改词那段能看出演员之间的默契，不是演出来的。</p></div>
+            <div class="cmt"><div class="who"><span class="avatar">修</span><b>修车摊老李</b><span>11-25</span></div><p>没想到自己的段子能上线，感谢剪辑把节奏修顺了。下次想写一段讲换季保养的。</p></div>
+            <div class="cmt"><div class="who"><span class="avatar">阿</span><b>阿May看剧</b><span>11-24</span></div><p>整体不错，但方言专场的音量有点忽大忽小，直播收音还要再稳一点。</p></div>
+            <div class="cmt"><div class="who"><span class="avatar">三</span><b>三环骑手小赵</b><span>11-24</span></div><p>午休看一集短剧刚好，十二分钟不拖。希望多拍点跟送外卖有关的题材，太有代入感了。</p></div>
+            <div class="cmt"><div class="who"><span class="avatar">旧</span><b>旧书摊主</b><span>11-23</span></div><p>相声新编里捧哏的台词量控制得好，不抢戏也不木。这个分寸比包袱本身更难。</p></div>
+          </div>
+        </section>
+
+        <!-- 9 相关资讯 -->
+        <section class="block" id="news">
+          <div class="block-head">
+            <h2>社区与行业动态</h2>
+            <span class="desc">6 条 · 近期</span>
+          </div>
+          <div class="news">
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/mogu-juchang-xinwen01/600/400" width="600" height="400" alt="蘑菇剧场第四季开播发布会现场" loading="lazy">
+              <div>
+                <div class="date">2026-11-29</div>
+                <h3>蘑菇剧场第四季开播，场景从胡同口搬进公共厨房</h3>
+                <p>新一季把主要冲突集中在六户共用的厨房，人物调度更密，单集信息量比第三季提升约三成。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/caishichang-xilie02/600/400" width="600" height="400" alt="菜市场系列相声排练现场" loading="lazy">
+              <div>
+                <div class="date">2026-11-28</div>
+                <h3>“菜市场系列”完成三段，贯口部分耗时两周打磨</h3>
+                <p>创作团队称最难的不是写笑点，而是让十二种鱼名的报菜名听起来不像背书。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/fangyan-zhibo03/600/400" width="600" height="400" alt="方言喜乐汇直播专场现场" loading="lazy">
+              <div>
+                <div class="date">2026-11-27</div>
+                <h3>方言喜乐汇确定三个地域专场，胶东场回放热度最高</h3>
+                <p>川渝、东北、胶东三场中，胶东专场因“用方言解释内卷”片段出圈，回放播放量领先。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/shequ-tougao04/600/400" width="600" height="400" alt="社区投稿评审现场记录" loading="lazy">
+              <div>
+                <div class="date">2026-11-26</div>
+                <h3>社区投稿本月 47 条，6 条进入排练厅试演</h3>
+                <p>评审标准公开为三条：题材具体、细节真实、结构能立住。修车摊题材连续两月占多数。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/duanzi-pingfen05/600/400" width="600" height="400" alt="独角段子评分趋势图示意" loading="lazy">
+              <div>
+                <div class="date">2026-11-25</div>
+                <h3>独角段子平均时长缩短至 3 分 20 秒，完播率上升</h3>
+                <p>数据反映观众更愿意在通勤场景里看完一条完整段子，长段子转向访谈和直播承载。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/quyi-ketang06/600/400" width="600" height="400" alt="曲艺小课堂录制现场" loading="lazy">
+              <div>
+                <div class="date">2026-11-24</div>
+                <h3>曲艺小课堂新增贯口换气专题，配慢速示范音频</h3>
+                <p>这是小课堂第一次加入可跟练音频，后续计划把快板、捧逗也做成可跟练版本。</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 10 相关推荐 -->
+        <section class="block" id="related">
+          <div class="block-head">
+            <h2>延伸方向</h2>
+            <span class="desc">8 个可继续深挖的入口</span>
+          </div>
+          <div class="index-tags">
+            <a href="#deep">贯口与报菜名</a>
+            <a href="#guide">单口与一人多角</a>
+            <a href="#faq">捧哏的接话位置</a>
+            <a href="#deep">短剧反转的埋点</a>
+            <a href="#cats">市井题材创作</a>
+            <a href="#cats">方言语气词用法</a>
+            <a href="#news">票友投稿评审标准</a>
+            <a href="#cats">快板持板姿势</a>
+          </div>
+        </section>
+
+        <!-- 11 榜单 -->
+        <section class="block" id="rank">
+          <div class="block-head">
+            <h2>本周社区热度榜</h2>
+            <span class="desc">按播放与讨论综合</span>
+          </div>
+          <div class="rank">
+            <ol>
+              <li><span class="nm">一个人的家长群<small>独角段子 · 单口</small></span><span class="heat">热度 98.6</span></li>
+              <li><span class="nm">蒜香胡同 第 8 集<small>市井情景剧</small></span><span class="heat">热度 96.2</span></li>
+              <li><span class="nm">代客杀鱼<small>相声新编 · 贯口</small></span><span class="heat">热度 94.8</span></li>
+              <li><span class="nm">认错人<small>麻花短剧 · 第四季</small></span><span class="heat">热度 92.1</span></li>
+              <li><span class="nm">捧哏的自我修养<small>演员访谈</small></span><span class="heat">热度 89.5</span></li>
+              <li><span class="nm">方言喜乐汇·胶东专场<small>直播回放</small></span><span class="heat">热度 87.3</span></li>
+              <li><span class="nm">修车摊的对口<small>社区投稿</small></span><span class="heat">热度 84.0</span></li>
+              <li><span class="nm">快板入门：七块板怎么起手<small>曲艺小课堂</small></span><span class="heat">热度 81.6</span></li>
+            </ol>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- 右辅助栏 -->
+      <aside class="rail" aria-label="辅助信息">
+        <div class="rail-card">
+          <h4>今晚播出</h4>
+          <ul class="mini">
+            <li><a href="#updates">《蒜香胡同》第 8 集</a><span>20:00 · 市井情景剧</span></li>
+            <li><a href="#updates">菜市场系列《代客杀鱼》</a><span>已上线 · 相声新编</span></li>
+            <li><a href="#news">方言喜乐汇·胶东专场回放</a><span>随时可看 · 直播回放</span></li>
+          </ul>
+        </div>
+        <div class="rail-card">
+          <h4>热门标签</h4>
+          <div class="rail-tags">
+            <a href="#featured">胡同群像</a>
+            <a href="#featured">贯口</a>
+            <a href="#featured">一人多角</a>
+            <a href="#featured">京味对白</a>
+            <a href="#featured">四川话</a>
+            <a href="#featured">票友原创</a>
+            <a href="#featured">后台同期声</a>
+          </div>
+        </div>
+        <div class="quote-card">
+          <p>“包袱不是写出来的，是排出来的。同一句话，早半秒和晚半秒，效果差一整条街。”</p>
+          <div class="who">—— 《捧哏的自我修养》访谈摘录</div>
+        </div>
+        <div class="rail-card">
+          <h4>投稿说明</h4>
+          <p>社区投稿需一段完整表演录像与文字稿，题材具体、细节真实者优先进入排练厅试演。本月 47 条投稿中 6 条入选。</p>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="brandline">
+          <svg viewBox="0 0 40 40" aria-hidden="true">
+            <path d="M20 4c3.2 0 5.6 2.4 5.6 5.4 0 1.3-.5 2.5-1.3 3.4 2.6.9 4.4 3.3 4.4 6.2 0 3.6-2.9 6.4-6.5 6.4h-4.4c-3.6 0-6.5-2.8-6.5-6.4 0-2.9 1.8-5.3 4.4-6.2-.8-.9-1.3-2.1-1.3-3.4C14.4 6.4 16.8 4 20 4z" fill="#e0762b"/>
+            <path d="M14 26h12l-2.4 9.2a1.6 1.6 0 0 1-1.6 1.2h-4a1.6 1.6 0 0 1-1.6-1.2L14 26z" fill="#c99a2e"/>
+          </svg>
+          <b>九一蘑菇麻花</b>
+        </div>
+        <p class="about">专注民间曲艺与喜剧短剧的内容品牌，制作麻花短剧、相声新编、市井情景剧与方言直播，记录市井生活里值得留下来的笑料。</p>
+      </div>
+      <div>
+        <h5>内容频道</h5>
+        <ul>
+          <li><a href="#featured">麻花剧场</a></li>
+          <li><a href="#featured">相声新编</a></li>
+          <li><a href="#featured">市井情景剧</a></li>
+          <li><a href="#featured">方言喜乐汇</a></li>
+          <li><a href="#featured">独角段子</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>社区</h5>
+        <ul>
+          <li><a href="#comments">观众评论</a></li>
+          <li><a href="#news">社区动态</a></li>
+          <li><a href="#rank">热度榜</a></li>
+          <li><a href="#related">延伸方向</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>关于</h5>
+        <ul>
+          <li><a href="#overview">内容方向</a></li>
+          <li><a href="#guide">观看路线</a></li>
+          <li><a href="#deep">深度解析</a></li>
+          <li><a href="#updates">更新公告</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 九一蘑菇麻花 · 内容与条目信息以实际播出为准</span>
+      <span>页面数据为内容展示示例，评分与热度由社区综合计算</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var input=document.getElementById('q');
+  var btn=document.getElementById('qbtn');
+  var note=document.getElementById('searchNote');
+  var grid=document.getElementById('cardGrid');
+  if(!grid) return;
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+
+  function run(){
+    var kw=(input.value||'').trim().toLowerCase();
+    if(!kw){
+      cards.forEach(function(c){c.style.display='';});
+      note.classList.remove('on');
+      note.textContent='';
+      return;
+    }
+    var hit=0;
+    cards.forEach(function(c){
+      var t=c.textContent.toLowerCase();
+      var ok=t.indexOf(kw)>-1;
+      c.style.display=ok?'':'none';
+      if(ok) hit++;
+    });
+    note.classList.add('on');
+    if(hit===0){
+      note.textContent='没有找到与“'+kw+'”匹配的条目，可试试“麻花短剧”“相声新编”“方言”等关键词。';
+    }else{
+      note.textContent='在麻花剧场中匹配到 '+hit+' 个条目，关键词：“'+kw+'”。';
+    }
+  }
+  btn.addEventListener('click',run);
+  input.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();run();}
+  });
+  input.addEventListener('input',function(){
+    if(!input.value.trim()) run();
+  });
+
+  // 分类筛选
+  var catLinks=document.querySelectorAll('#catGrid [data-cat]');
+  Array.prototype.forEach.call(catLinks,function(a){
+    a.addEventListener('click',function(){
+      var cat=a.getAttribute('data-cat');
+      input.value=cat;
+      run();
+    });
+  });
+})();
+</script>
+</body>
+  </html>
